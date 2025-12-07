@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inicio</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+  <!-- NAV: dinámico, accesible, responsive -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span>Pepsi Store Perú</span></a>
+
+      <button id="btnMenu" class="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="mainNav" class="nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="nosotros.html" class="nav-link">Nosotros</a>
+        <a href="servicio.html" class="nav-link">Servicios</a>
+        <a href="producto.html" class="nav-link">Productos</a>
+        <a href="contactenos.html" class="nav-link cta">Contáctenos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="hero-title">La mejor Pepsi del Perú  </h1>
+      <p class="hero-sub">Siente el refrescante sabor original.</p>
+      <a class="btn-primary" href="servicio.html">Servicios</a>
+
+      <div class="showcase">
+        <div class="card" tabindex="0">
+          <img src="IMAGENES/pngwing.com.png" alt="Producto 1">
+          <h3>Producto 1</h3>
+          <p>Descripción corta que vende.</p>
+        </div>
+
+        <div class="card" tabindex="0">
+          <img src="IMAGENES/pepsidiet-removebg-preview.png" alt="Producto 2">
+          <h3>Producto 2</h3>
+          <p>Descripción corta que vende.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="anim-area">
+      <div class="dot" aria-hidden="true"></div>
+      <div class="dot dot--two" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> © 2025 Cristian Soda — Inspirando frescura en todo el país.</div>
+      <div class="socials">
+        <a href="#" aria-label="instagram">IG</a>
+        <a href="#" aria-label="facebook">FB</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="JS/script01.js"></script>
+</body>
+</html>
